@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Late Night Maggie – Prototype</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container">
+        <h1 class="brand">Frontend Design Test</h1>
+        <nav class="nav" aria-label="Primary">
+          <ul>
+            <li><a href="#cards">Cards</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+          <h2 id="hero-title" class="hero__title">Late Night Maggie<br/><span>Party for the boost</span></h2>
+          <p class="hero__lead">A playful layout with tilted cards and flowing paths.</p>
+        </div>
+        <!-- Background curves -->
+        <svg class="curves" viewBox="0 0 1440 1024" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="curve-glow" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0d0c1d" />
+              <stop offset="100%" stop-color="#141229" />
+            </linearGradient>
+            <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="18" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <rect width="1440" height="1024" fill="url(#curve-glow)" />
+          <path class="curve" filter="url(#soft-glow)" d="M-120 180 C 180 320, 520 280, 860 360 C 1100 416, 1280 520, 1580 480" />
+          <path class="curve" filter="url(#soft-glow)" d="M-120 540 C 200 640, 540 560, 880 640 C 1140 700, 1320 820, 1580 780" />
+          <path class="curve" filter="url(#soft-glow)" d="M-120 880 C 160 980, 520 900, 900 980 C 1200 1040, 1440 1130, 1680 1080" />
+        </svg>
+      </section>
+
+      <section id="cards" class="cards" aria-label="Gallery">
+        <div class="card-grid">
+          <article class="card tilt-1">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1200&auto=format&fit=crop" alt="A bowl of noodles on a table" loading="lazy"/>
+              <figcaption>
+                <h3>Late Night Maggie</h3>
+                <p>Party for the boost</p>
+              </figcaption>
+            </figure>
+          </article>
+          <article class="card tilt-2">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=1200&auto=format&fit=crop" alt="Smiling person holding noodles" loading="lazy"/>
+              <figcaption>
+                <h3>Late Night Maggie</h3>
+                <p>Party for the boost</p>
+              </figcaption>
+            </figure>
+          </article>
+          <article class="card tilt-3">
+            <figure>
+              <img src="https://images.unsplash.com/photo-1532634896-26909d0d4b6a?q=80&w=1200&auto=format&fit=crop" alt="Cooking ingredients on a counter" loading="lazy"/>
+              <figcaption>
+                <h3>Late Night Maggie</h3>
+                <p>Party for the boost</p>
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about">
+        <div class="container">
+          <h2>About this mock</h2>
+          <p>This is a lightweight HTML/CSS/JS implementation inspired by the provided Figma shot with a deep navy background, subtle curved tracks, and staggered, rotated cards.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> Demo</small>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
